@@ -186,6 +186,15 @@
     .now-list i { color: var(--accent); margin-top: 5px; width: 16px; text-align: center; flex: none; }
     .now-list strong { color: var(--text); font-weight: 600; }
 
+    /* Experience */
+    .job { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 20px; }
+    .job-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; }
+    .job h3 { font-size: 1.1rem; }
+    .job .meta { color: var(--text-muted); font-size: 0.9rem; }
+    .job .title { color: var(--accent); font-weight: 500; margin: 2px 0 12px; }
+    .job ul { padding-left: 20px; color: var(--text-muted); display: grid; gap: 6px; margin-bottom: 14px; }
+    .job ul strong { color: var(--text); font-weight: 600; }
+
     /* Cards */
     .grid {
       display: grid;
@@ -264,6 +273,7 @@
       <a class="nav-name" href="#top">Saurabh Tiwari</a>
       <ul class="nav-links">
         <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
         <li><a href="#opensource">Open Source</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#skills">Skills</a></li>
@@ -299,6 +309,27 @@
           <li><i class="fas fa-video"></i><span><strong>Video understanding:</strong> a spatial-temporal scene graph pipeline for video QA with YOLOv8 and an LLM through Ollama.</span></li>
           <li><i class="fas fa-shield-halved"></i><span><strong>Backend:</strong> improving the infrastructure and role-based access of my Criminal Management System.</span></li>
         </ul>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="container">
+        <h2>Experience</h2>
+        <p class="section-intro">Industry research internship.</p>
+        <article class="job">
+          <div class="job-head">
+            <h3>Samsung PRISM (Samsung R&amp;D Institute India)</h3>
+            <span class="meta">Sep 2025 – Jan 2026 · Remote</span>
+          </div>
+          <p class="title">Software Engineering Intern: Real-Time Telemetry and Data Systems</p>
+          <ul>
+            <li>Implemented matrix transformations and 3D coordinate mapping in C++ and Python for real-time spatial analytics.</li>
+            <li>Built multithreaded pipelines for 60 Hz telemetry streams, cutting pipeline latency by <strong>40%</strong> while keeping data updates thread-safe.</li>
+            <li>Wrote automated data-validation and stress-testing routines to catch anomalies and measure reliability.</li>
+            <li>Worked with Samsung R&amp;D mentors through code reviews, and received a <strong>Certificate of Excellence</strong> with monetary recognition.</li>
+          </ul>
+          <div class="tags"><span class="tag">C++</span><span class="tag">Python</span><span class="tag">Multithreading</span><span class="tag">Real-time systems</span></div>
+        </article>
       </div>
     </section>
 
