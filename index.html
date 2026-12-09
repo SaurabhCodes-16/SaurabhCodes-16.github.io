@@ -305,7 +305,7 @@
         <p>I also contribute to open-source machine learning and computer vision libraries. I look for bugs in real workflows, fix them, and add the tests that would have caught them.</p>
 
         <ul class="now-list">
-          <li><i class="fas fa-eye"></i><span><strong>OpenCV DNN:</strong> fixing edge cases in the DNN engine's layers, with C++ tests.</span></li>
+          <li><i class="fas fa-eye"></i><span><strong>OpenCV DNN:</strong> adding ONNX operators and fixing edge cases in the DNN engine's layers, with C++ tests.</span></li>
           <li><i class="fas fa-video"></i><span><strong>Video understanding:</strong> a spatial-temporal scene graph pipeline for video QA with YOLOv8 and an LLM through Ollama.</span></li>
           <li><i class="fas fa-shield-halved"></i><span><strong>Backend:</strong> improving the infrastructure and role-based access of my Criminal Management System.</span></li>
         </ul>
@@ -336,8 +336,15 @@
     <section id="opensource">
       <div class="container">
         <h2>Open Source</h2>
-        <p class="section-intro">Bug fixes and tests in machine learning and computer vision libraries.</p>
+        <p class="section-intro">New operators, bug fixes and tests in machine learning and computer vision libraries.</p>
         <div class="grid">
+          <article class="card">
+            <div class="card-top"><span class="org"><i class="fas fa-eye"></i> OpenCV</span><span class="status approved">Approved</span></div>
+            <h3>Add the ONNX MelWeightMatrix operator</h3>
+            <p>Added the mel filter bank operator that speech models such as Whisper use, to the new DNN engine. It matches the ONNX reference exactly on 20,000 random configurations, for every output type the spec allows.</p>
+            <a class="link" href="https://github.com/opencv/opencv/pull/31360" target="_blank">opencv/opencv#31360</a>
+          </article>
+
           <article class="card">
             <div class="card-top"><span class="org"><i class="fas fa-eye"></i> OpenCV</span><span class="status merged">Merged</span></div>
             <h3>Restore HuMoments accuracy coverage</h3>
@@ -361,16 +368,23 @@
 
           <article class="card">
             <div class="card-top"><span class="org"><i class="fas fa-layer-group"></i> Hugging Face timm</span><span class="status merged">Merged</span></div>
+            <h3>Resize PiT position embeddings at a new image size</h3>
+            <p>Implemented the position embedding resize that PiT models had left as a FIXME, so pretrained PiT weights now load at any image size.</p>
+            <a class="link" href="https://github.com/huggingface/pytorch-image-models/pull/2927" target="_blank">huggingface/pytorch-image-models#2927</a>
+          </article>
+
+          <article class="card">
+            <div class="card-top"><span class="org"><i class="fas fa-layer-group"></i> Hugging Face timm</span><span class="status merged">Merged</span></div>
             <h3>Resize NesT position embeddings at a new image size</h3>
             <p>Fixed fine-tuning pretrained NesT models at a higher resolution, which failed with a size mismatch.</p>
             <a class="link" href="https://github.com/huggingface/pytorch-image-models/pull/2918" target="_blank">huggingface/pytorch-image-models#2918</a>
           </article>
 
           <article class="card">
-            <div class="card-top"><span class="org"><i class="fas fa-chart-line"></i> sbi (NumFOCUS)</span><span class="status approved">Approved</span></div>
-            <h3>Update the ArviZ how-to guide for ArviZ 1.x</h3>
-            <p>Updated the MCMC diagnostics guide, which failed with ArviZ 1.x, including the PyMC and Pyro examples.</p>
-            <a class="link" href="https://github.com/sbi-dev/sbi/pull/2270" target="_blank">sbi-dev/sbi#2270</a>
+            <div class="card-top"><span class="org"><i class="fas fa-chart-line"></i> sbi (NumFOCUS)</span><span class="status review">In review</span></div>
+            <h3>Give 1-D histograms the requested number of bins</h3>
+            <p>Fixed pairplot histograms, which drew one bin fewer than requested and zero-width bins for constant samples, with regression tests.</p>
+            <a class="link" href="https://github.com/sbi-dev/sbi/pull/2330" target="_blank">sbi-dev/sbi#2330</a>
           </article>
         </div>
       </div>
@@ -386,6 +400,13 @@
             <p>A spatial-temporal scene graph pipeline that answers questions about videos. It detects and tracks objects with YOLOv8, builds relation triplets over time, and reasons over them with an LLM through Ollama.</p>
             <div class="tags"><span class="tag">Python</span><span class="tag">YOLOv8</span><span class="tag">Ollama</span></div>
             <a href="https://github.com/SaurabhCodes-16/SteVe" target="_blank"><i class="fa-brands fa-github"></i> View on GitHub</a>
+          </article>
+
+          <article class="card">
+            <h3>OCR for Early Modern Spanish Prints</h3>
+            <p>An OCR pipeline for 17th-century printed Spanish: OpenCV page cleanup, deskewing and line segmentation, a CRNN trained with CTC loss, and an LLM step that fixes OCR errors without modernizing the spelling.</p>
+            <div class="tags"><span class="tag">PyTorch</span><span class="tag">OpenCV</span><span class="tag">CRNN</span><span class="tag">LLM</span></div>
+            <a href="https://github.com/SaurabhCodes-16/renaissance-ocr" target="_blank"><i class="fa-brands fa-github"></i> View on GitHub</a>
           </article>
 
           <article class="card">
